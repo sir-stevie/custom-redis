@@ -1,0 +1,11 @@
+[package]
+edition = "2024"
+name = "application"
+version = "0.1.0"
+
+[dependencies]
+chrono = "0.4.42"
+domain = { path = "../domain" }
+
+[lints]
+workspace = true

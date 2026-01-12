@@ -1,0 +1,12 @@
+[package]
+edition = "2024"
+name = "domain"
+version = "0.1.0"
+
+[dependencies]
+bon = "3.8.1"
+chrono = "0.4.42"
+parking_lot = "0.12.5"
+
+[lints]
+workspace = true

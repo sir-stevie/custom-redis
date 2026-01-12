@@ -1,0 +1,14 @@
+[package]
+edition = "2024"
+name = "adapters"
+version = "0.1.0"
+
+[dependencies]
+application = { path = "../application" }
+axum = "0.8.8"
+base64 = "0.22.1"
+domain = { path = "../domain" }
+serde = { version = "1.0.228", features = ["derive"] }
+
+[lints]
+workspace = true

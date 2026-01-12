@@ -1,0 +1,16 @@
+[package]
+edition = "2024"
+name = "inftrastructure"
+version = "0.1.0"
+
+[dependencies]
+adapters = { path = "../adapters" }
+application = { path = "../application" }
+axum = "0.8.8"
+domain = { path = "../domain" }
+tokio = { version = "1.49.0", features = ["full"] }
+tracing = "0.1.44"
+tracing-subscriber = { version = "0.3.22", features = ["env-filter"] }
+
+[lints]
+workspace = true
